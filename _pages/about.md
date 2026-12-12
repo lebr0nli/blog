@@ -1,18 +1,14 @@
 ---
 permalink: /about/
 title: "About me"
-last_modified_at: 2025-10-25 10:15:00 +0800
+last_modified_at: 2026-12-12 10:15:00 +0800
 toc: true
 toc_sticky: true
 ---
 
 ## whoami
 
-- Alan Li ≡ alanlitw ≡ lebr0nli ≡ a nobody
-
-## pwd
-
-- /Users/NYCU
+- Alan Li ≡ lebr0nli
 
 ## ls ~/favorites
 
@@ -27,37 +23,45 @@ toc_sticky: true
 ## Work Experience
 
 - Researcher Intern @ _DEVCORE_
-  - Find and report 0-day vulnerabilities in various applications (mostly web applications)
-    - My most significant finding was the critical vulnerabilities in [Zimbra Collaboration Suite](https://en.wikipedia.org/wiki/Zimbra), including XSS, SSRF, and Pre-Auth RCE
-      - You can check Zimbra's [security advisories](https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories) for more details
-  - _September 2023 - July 2024_
+    - Find and report 0-day vulnerabilities in various applications (mostly web applications)
+        - My most significant finding was the critical vulnerabilities in [Zimbra Collaboration Suite](https://en.wikipedia.org/wiki/Zimbra), including XSS, SSRF, and Pre-Auth RCE
+            - You can check Zimbra's [security advisories](https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories) for more details
+    - _September 2023 - July 2024_
 
 ## Vulnerability Reports
 
-| Company / Product          | Vulnerability                                   | Time    |
-| -------------------------- | ----------------------------------------------- | ------- |
-| Mozilla Firefox            | connect-src CSP Bypass (CVE-2025-6427)          | 2025.06 |
-| Zimbra Collaboration Suite | OS Command Injection (CVE-2024-45519)           | 2024.09 |
-| Zimbra Collaboration Suite | Server-Side Request Forgery (CVE-2024-45518)    | 2024.09 |
-| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45517)           | 2024.09 |
-| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45516)           | 2024.09 |
-| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45515)           | 2024.09 |
-| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45514)           | 2024.09 |
-| QNAP - Video Station       | OS Command Injection (CVE-2023-47563)           | 2024.09 |
-| QNAP - QuFirewall          | Path Traversal (CVE-2023-41290, CVE-2023-41291) | 2024.04 |
-| QNAP - Photo Station       | OS Command Injection (CVE-2023-47562)           | 2024.02 |
-| QNAP - Photo Station       | Cross-site Scripting (CVE-2023-47561)           | 2024.02 |
-| QNAP - QuMagie             | OS Command Injection (CVE-2023-47560)           | 2024.01 |
-| QNAP - QuMagie             | Cross-site Scripting (CVE-2023-47559)           | 2024.01 |
-| QNAP - QcalAgent           | OS Command Injection (CVE-2023-41289)           | 2024.01 |
-| Quizlet                    | REDACTED (Priority 2 on Bugcrowd)               | 2022.02 |
-| Dcard                      | Insecure Direct Object References               | 2021.11 |
-| Quizlet                    | REDACTED (Priority 3 on Bugcrowd)               | 2021.09 |
-| Quizlet                    | REDACTED (Priority 3 on Bugcrowd)               | 2021.08 |
-| Dcard                      | Open Redirect                                   | 2021.07 |
-| Dcard                      | Open Redirect                                   | 2020.09 |
-| Dcard                      | Insecure Direct Object References               | 2020.08 |
-| Dcard                      | Insecure Direct Object References               | 2020.08 |
+| Company / Product          | Vulnerability                                          | Time    |
+| -------------------------- | ------------------------------------------------------ | ------- |
+| Google Chrome              | CSP Bypass (CVE-2026-120930)                           | 2026.11 |
+| Google Chrome              | Extension File Permission Bypass (crbug.com/493955231) | 2026.05 |
+| Mozilla Firefox            | CSP Bypass (CVE-2026-12302)                            | 2026.06 |
+| Mozilla Firefox            | CSP Bypass (CVE-2026-8955)                             | 2026.05 |
+| Apple Safari (WebKit)      | CSP Bypass (CVE-2026-43670)                            | 2026.05 |
+| Google Chrome              | Extension File Permission Bypass (CVE-2026-7937)       | 2026.05 |
+| Google Chrome              | CSP Bypass (CVE-2026-5911)                             | 2026.04 |
+| Mozilla Firefox            | CSP Bypass (CVE-2026-6774)                             | 2026.04 |
+| Mozilla Firefox            | CSP Bypass (CVE-2025-6427)                             | 2025.06 |
+| Zimbra Collaboration Suite | OS Command Injection (CVE-2024-45519)                  | 2024.09 |
+| Zimbra Collaboration Suite | Server-Side Request Forgery (CVE-2024-45518)           | 2024.09 |
+| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45517)                  | 2024.09 |
+| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45516)                  | 2024.09 |
+| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45515)                  | 2024.09 |
+| Zimbra Collaboration Suite | Cross-Site Scripting (CVE-2024-45514)                  | 2024.09 |
+| QNAP - Video Station       | OS Command Injection (CVE-2023-47563)                  | 2024.09 |
+| QNAP - QuFirewall          | Path Traversal (CVE-2023-41290, CVE-2023-41291)        | 2024.04 |
+| QNAP - Photo Station       | OS Command Injection (CVE-2023-47562)                  | 2024.02 |
+| QNAP - Photo Station       | Cross-site Scripting (CVE-2023-47561)                  | 2024.02 |
+| QNAP - QuMagie             | OS Command Injection (CVE-2023-47560)                  | 2024.01 |
+| QNAP - QuMagie             | Cross-site Scripting (CVE-2023-47559)                  | 2024.01 |
+| QNAP - QcalAgent           | OS Command Injection (CVE-2023-41289)                  | 2024.01 |
+| Quizlet                    | REDACTED (Priority 2 on Bugcrowd)                      | 2022.02 |
+| Dcard                      | Insecure Direct Object References                      | 2021.11 |
+| Quizlet                    | REDACTED (Priority 3 on Bugcrowd)                      | 2021.09 |
+| Quizlet                    | REDACTED (Priority 3 on Bugcrowd)                      | 2021.08 |
+| Dcard                      | Open Redirect                                          | 2021.07 |
+| Dcard                      | Open Redirect                                          | 2020.09 |
+| Dcard                      | Insecure Direct Object References                      | 2020.08 |
+| Dcard                      | Insecure Direct Object References                      | 2020.08 |
 
 ## CTF (Capture the Flag)
 
@@ -90,32 +94,32 @@ toc_sticky: true
 ## Side Project
 
 - [GEP (GDB Enhanced Prompt)](https://github.com/lebr0nli/GEP)
-  - Enhance your GDB with fzf history search, fish-like autosuggestions, tab auto-completion with fzf, and more!
-  - Python
-  - GDB plug-in
+    - Enhance your GDB with fzf history search, fish-like autosuggestions, tab auto-completion with fzf, and more!
+    - Python
+    - GDB plug-in
 
 - [PHPFun](https://github.com/lebr0nli/PHPFun)
-  - PHP obfuscator
-  - Python CLI
-  - Simple Web Interface with Brython
-  - CTF tool
+    - PHP obfuscator
+    - Python CLI
+    - Simple Web Interface with Brython
+    - CTF tool
 
 ## Open Source Contribution
 
 - [pwndbg](https://github.com/pwndbg/pwndbg)
-  - Exploit Development and Reverse Engineering with GDB Made Easy
-  - Python
-  - My [commits](https://github.com/pwndbg/pwndbg/commits?author=lebr0nli)
+    - Exploit Development and Reverse Engineering with GDB Made Easy
+    - Python
+    - My [commits](https://github.com/pwndbg/pwndbg/commits?author=lebr0nli)
 
 - [one_gadget](https://github.com/david942j/one_gadget)
-  - The best tool for finding one gadget RCE in libc.so.6
-  - Ruby
-  - My [commits](https://github.com/david942j/one_gadget/commits?author=lebr0nli)
+    - The best tool for finding one gadget RCE in libc.so.6
+    - Ruby
+    - My [commits](https://github.com/david942j/one_gadget/commits?author=lebr0nli)
 
 - [Hackbar](https://github.com/0140454/hackbar)
-  - A browser extension for Penetration Testing
-  - Javascript
-  - My [commits](https://github.com/0140454/hackbar/commits?author=lebr0nli)
+    - A browser extension for Penetration Testing
+    - Javascript
+    - My [commits](https://github.com/0140454/hackbar/commits?author=lebr0nli)
 
 ## Certification
 
