@@ -36,7 +36,7 @@ toc_sticky: true
 | Google Chrome              | Extension File Permission Bypass (crbug.com/493955231) | 2026.05 |
 | Mozilla Firefox            | CSP Bypass (CVE-2026-12302)                            | 2026.06 |
 | Mozilla Firefox            | CSP Bypass (CVE-2026-8955)                             | 2026.05 |
-| Apple Safari (WebKit)      | CSP Bypass (CVE-2026-43670)                            | 2026.05 |
+| Apple Safari               | CSP Bypass (CVE-2026-43670)                            | 2026.05 |
 | Google Chrome              | Extension File Permission Bypass (CVE-2026-7937)       | 2026.05 |
 | Google Chrome              | CSP Bypass (CVE-2026-5911)                             | 2026.04 |
 | Mozilla Firefox            | CSP Bypass (CVE-2026-6774)                             | 2026.04 |
